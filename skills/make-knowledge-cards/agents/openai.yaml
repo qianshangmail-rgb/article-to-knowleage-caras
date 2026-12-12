@@ -1,0 +1,4 @@
+interface:
+  display_name: "知识卡片"
+  short_description: "把粘贴的文章或本地 Markdown、TXT 文件提炼成知识卡片"
+  default_prompt: "使用 $make-knowledge-cards，把我提供的文章整理成知识卡片。"
